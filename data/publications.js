@@ -3,7 +3,6 @@
 window.PUBLICATION_DATA = {
   preprints: [
     { year: 2026, title: "Wiener's criterion and resolutivity for the p-parabolic equation", authors: "M. Parviainen", links: [{ label: "arXiv", url: "https://arxiv.org/abs/2610.26466" }] },
-    { year: 2026, title: "Concentration inequalities for leave-one-out cross validation", authors: "L. Viitasaari", links: [{ label: "arXiv", url: "https://arxiv.org/abs/2211.02478" }, { label: "Lean formalization", url: "https://github.com/BennyAvelin/leave-one-out-concentration" }] },
     { year: 2026, title: "Coarse ellipticity and De Giorgi–Nash–Moser theory in the optimal range", authors: "S. Armstrong, T. Kuusi and A. Turpeinen", links: [{ label: "arXiv", url: "https://arxiv.org/abs/2610.11879" }, { label: "Lean formalization", url: "https://github.com/scottnarmstrong/CoarseDeGiorgi" }] },
     { year: 2026, title: "Regularity of soda-can domains for the p-parabolic equation", authors: "M. Parviainen", links: [{ label: "arXiv", url: "https://arxiv.org/abs/2610.06497" }] },
     { year: 2026, title: "Absorption cutoff and stationary singularities for rounded Gaussian random dynamical systems", links: [{ label: "arXiv", url: "https://arxiv.org/abs/2608.15914" }, { label: "Lean formalization", url: "https://github.com/BennyAvelin/AbsorptionCutoff" }] },
@@ -14,6 +13,7 @@ window.PUBLICATION_DATA = {
     { year: 2024, title: "On the Impact of Approximation Errors on Extreme Quantile Estimation with Applications to Functional Data Analysis", authors: "J. Pere, V. Garino, P. Ilmonen and L. Viitasaari", links: [{ label: "arXiv", url: "https://arxiv.org/abs/2307.03581" }] }
   ],
   publications: [
+    { year: 2026, title: "Concentration inequalities for leave-one-out cross validation", authors: "L. Viitasaari", note: "Accepted in Journal of Machine Learning Research (JMLR)", links: [{ label: "arXiv", url: "https://arxiv.org/abs/2211.02478" }, { label: "Lean formalization", url: "https://github.com/BennyAvelin/leave-one-out-concentration" }] },
     { year: 2025, title: "Training in reverse: How iteration order influences convergence and stability in deep learning", authors: "B. Dherin, A. Karlsson, H. Mazzawi, J. Gonzalvo and M. Munn", note: "Accepted in TMLR", links: [{ label: "TMLR", url: "https://openreview.net/pdf?id=GZCBM2Yo3a" }, { label: "arXiv", url: "https://arxiv.org/abs/2502.01557" }] },
     { year: 2026, title: "Weak and Perron Solutions for Stationary Kramers–Fokker–Planck Equations in Bounded Domains", authors: "M. Hou", links: [{ label: "Potential Analysis", url: "https://link.springer.com/article/10.1007/s11118-025-10242-z" }, { label: "arXiv", url: "https://arxiv.org/abs/2405.04070" }] },
     { year: 2025, title: "1D stochastic pressure equation with log-correlated Gaussian coefficients", authors: "T. Kuusi, P. Nummi, E. Saksman, J. Tölle and L. Viitasaari", links: [{ label: "Stochastic Processes and their Applications", url: "https://www.sciencedirect.com/science/article/pii/S0304414925002522" }, { label: "arXiv", url: "https://arxiv.org/abs/2402.09127" }] },
