@@ -2,7 +2,7 @@
 // Each link is rendered in order after the authors and note fields.
 window.PUBLICATION_DATA = {
   projects: [
-    { year: 2026, title: "EyringKramersFormal", note: "A Lean 4 / Mathlib library for sharp Eyring–Kramers asymptotics, including capacity and mean hitting time expansions to every finite order", links: [{ label: "GitHub repository", url: "https://github.com/BennyAvelin/EyringKramersFormal" }] }
+    { year: 2026, title: "EyringKramersFormal", note: "A Lean 4 / Mathlib library for sharp Eyring–Kramers asymptotics, including capacity and mean hitting time expansions to every finite order", links: [{ label: "Project website", url: "https://bennyavelin.github.io/EyringKramersFormal/" }, { label: "GitHub repository", url: "https://github.com/BennyAvelin/EyringKramersFormal" }] }
   ],
   preprints: [
     { year: 2026, title: "Wiener's criterion and resolutivity for the p-parabolic equation", authors: "M. Parviainen", links: [{ label: "arXiv", url: "https://arxiv.org/abs/2610.26466" }, { label: "Lean formalization", url: "https://github.com/BennyAvelin/PParabolic" }] },
