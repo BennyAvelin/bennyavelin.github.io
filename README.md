@@ -16,7 +16,7 @@ Then visit <http://localhost:8000>.
 
 ## Updating publications
 
-Edit `data/publications.js`. Entries are grouped into `preprints` and `publications`; each entry supports `year`, `title`, optional `authors`, optional `note`, and an optional list of labelled links. The page renders these entries automatically.
+Edit `data/publications.js`. Entries are grouped into `projects`, `preprints` and `publications`; each entry supports `year`, `title`, optional `authors`, optional `note`, and an optional list of labelled links. Use `projects` for standalone Lean projects. The page renders these entries automatically.
 
 ## Publishing
 
